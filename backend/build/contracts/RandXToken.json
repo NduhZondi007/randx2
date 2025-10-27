@@ -105,8 +105,7 @@
         }
       ],
       "stateMutability": "view",
-      "type": "function",
-      "constant": true
+      "type": "function"
     },
     {
       "inputs": [],
@@ -119,8 +118,7 @@
         }
       ],
       "stateMutability": "view",
-      "type": "function",
-      "constant": true
+      "type": "function"
     },
     {
       "inputs": [],
@@ -133,8 +131,7 @@
         }
       ],
       "stateMutability": "view",
-      "type": "function",
-      "constant": true
+      "type": "function"
     },
     {
       "inputs": [],
@@ -147,8 +144,7 @@
         }
       ],
       "stateMutability": "view",
-      "type": "function",
-      "constant": true
+      "type": "function"
     },
     {
       "inputs": [],
@@ -161,8 +157,7 @@
         }
       ],
       "stateMutability": "view",
-      "type": "function",
-      "constant": true
+      "type": "function"
     },
     {
       "inputs": [],
@@ -175,8 +170,7 @@
         }
       ],
       "stateMutability": "view",
-      "type": "function",
-      "constant": true
+      "type": "function"
     },
     {
       "inputs": [],
@@ -189,8 +183,7 @@
         }
       ],
       "stateMutability": "view",
-      "type": "function",
-      "constant": true
+      "type": "function"
     },
     {
       "inputs": [
@@ -222,8 +215,7 @@
         }
       ],
       "stateMutability": "view",
-      "type": "function",
-      "constant": true
+      "type": "function"
     },
     {
       "inputs": [
@@ -247,8 +239,7 @@
         }
       ],
       "stateMutability": "view",
-      "type": "function",
-      "constant": true
+      "type": "function"
     },
     {
       "inputs": [
@@ -22752,8 +22743,8 @@
     "1337": {
       "events": {},
       "links": {},
-      "address": "0x116Da9BB65819A9bc3A4e6Dac722bFf2C6084A31",
-      "transactionHash": "0xfecf513736f85987cbb3af5817312162cc52388bc7773ace5b0a7943d286f575"
+      "address": "0x958Cc416f55B00D4c3dB76Ce7fD42097169944BC",
+      "transactionHash": "0x017b432d56f72f56536703feed0f621bcaf6695ee18e4b8af525f8816a7d3f26"
     },
     "5777": {
       "events": {},
@@ -22763,8 +22754,7 @@
     }
   },
   "schemaVersion": "3.4.16",
-  "updatedAt": "2025-10-15T15:25:38.971Z",
-  "networkType": "ethereum",
+  "updatedAt": "2025-10-27T20:20:38.863Z",
   "devdoc": {
     "events": {
       "Approval(address,address,uint256)": {

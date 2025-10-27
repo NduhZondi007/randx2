@@ -30,8 +30,7 @@
         }
       ],
       "stateMutability": "view",
-      "type": "function",
-      "constant": true
+      "type": "function"
     },
     {
       "inputs": [],
@@ -44,8 +43,7 @@
         }
       ],
       "stateMutability": "view",
-      "type": "function",
-      "constant": true
+      "type": "function"
     },
     {
       "inputs": [
@@ -2395,19 +2393,18 @@
     "1337": {
       "events": {},
       "links": {},
-      "address": "0xac109C4E7e4F88AD6B47684fcD5bC3A79635cA9A",
-      "transactionHash": "0x32a154fe1e1debc3e97c8a87c61eb9abc05404438c770b6f731299a667b1a039"
+      "address": "0xB45523C1BcBc38baF8fe3647fea214A5fa5Acb88",
+      "transactionHash": "0x6b5074aeb69a50e770907066df7f35c2aa2a76fb6da78cce34f8075c6b4d94f4"
     },
     "5777": {
       "events": {},
       "links": {},
-      "address": "0xcAECb786D425a04346506C53a43f6105C48cdc47",
-      "transactionHash": "0xfa6aac7ce0663388a0b99d0c1248c1f0bdd0bd57055a170b0c42ebd11554bf04"
+      "address": "0xAee12a434cDF1580998104ceB34f3bBFf7B01ee0",
+      "transactionHash": "0x8a824b7ebe3c8eb265fcc16d20f3e3fad74d014cc4560d028b69b7aedde606d0"
     }
   },
   "schemaVersion": "3.4.16",
-  "updatedAt": "2025-10-15T15:25:38.980Z",
-  "networkType": "ethereum",
+  "updatedAt": "2025-10-27T20:20:38.873Z",
   "devdoc": {
     "events": {
       "ReservesUpdated(uint256)": {
