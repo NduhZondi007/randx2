@@ -87,7 +87,8 @@
         }
       ],
       "stateMutability": "view",
-      "type": "function"
+      "type": "function",
+      "constant": true
     },
     {
       "inputs": [
@@ -106,7 +107,8 @@
         }
       ],
       "stateMutability": "view",
-      "type": "function"
+      "type": "function",
+      "constant": true
     },
     {
       "inputs": [],
@@ -119,7 +121,8 @@
         }
       ],
       "stateMutability": "view",
-      "type": "function"
+      "type": "function",
+      "constant": true
     },
     {
       "inputs": [
@@ -138,7 +141,8 @@
         }
       ],
       "stateMutability": "view",
-      "type": "function"
+      "type": "function",
+      "constant": true
     },
     {
       "inputs": [
@@ -8436,8 +8440,8 @@
     "1337": {
       "events": {},
       "links": {},
-      "address": "0xE3c033E3EA70699d1eccBf90737bF932253a2222",
-      "transactionHash": "0xc52b0963cdb0bfb724ac10d8afb8df37dafd0ccaae6d6703538c7e1ff6f415b5"
+      "address": "0x71133a8C5C3A36057b25BacEe9490bE5A4C98dC0",
+      "transactionHash": "0xba9bbf7f0f2898c88f6abef9b14f04ea47ff9c2af2bb680971f813289465efbc"
     },
     "5777": {
       "events": {},
@@ -8447,7 +8451,8 @@
     }
   },
   "schemaVersion": "3.4.16",
-  "updatedAt": "2025-10-27T20:20:38.843Z",
+  "updatedAt": "2025-10-28T06:36:54.264Z",
+  "networkType": "ethereum",
   "devdoc": {
     "events": {
       "IdentityRevoked(address,address)": {

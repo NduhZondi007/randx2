@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 import useWallet from '../hooks/useWallet';
+import { useWalletContext } from './WalletContext';
 
 function Verify() {
-  const { account, verifyIdentity, status } = useWallet();
+  const { account, verifyIdentity, status } = useWalletContext();
   const [address, setAddress] = useState('');
 
   const handleSubmit = async (e) => {

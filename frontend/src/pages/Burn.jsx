@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import useWallet from '../hooks/useWallet';
-
+import WalletContext from './WalletContext';
+import { useWalletContext } from './WalletContext';
 function Burn() {
-  const { account, burnTokens, status } = useWallet();
+  const { account, burnTokens, status } = useWalletContext();
   const [amount, setAmount] = useState('');
 
   const handleSubmit = async (e) => {

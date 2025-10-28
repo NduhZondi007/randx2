@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 import useWallet from '../hooks/useWallet';
+import { useWalletContext } from './WalletContext';
 
 function Mint() {
-  const { account, mintTokens, status } = useWallet();
+  const { account, mintTokens, status } = useWalletContext();
   const [amount, setAmount] = useState('');
 
   const handleSubmit = async (e) => {

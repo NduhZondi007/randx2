@@ -1,24 +1,24 @@
-import React, { useState } from 'react';
-import useWallet from '../hooks/useWallet';
+// src/components/Transfer.jsx
+import React, { useState } from "react";
+import { useWalletContext } from "./WalletContext";
 
 function Transfer() {
-  const { account, transferTokens, status } = useWallet();
-  const [recipient, setRecipient] = useState('');
-  const [amount, setAmount] = useState('');
+  const { account, transferTokens, status } = useWalletContext();
+  const [recipient, setRecipient] = useState("");
+  const [amount, setAmount] = useState("");
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (!recipient || !amount) return;
     await transferTokens(recipient, amount);
-    setRecipient('');
-    setAmount('');
+    setRecipient("");
+    setAmount("");
   };
 
   return (
     <div>
-      <h1 className="heading">Transfer RandX Tokens</h1>
-      <p>Send tokens to another verified user. Enter their address and the amount.</p>
-      <form className="form" onSubmit={handleSubmit}>
+      <h2>Transfer</h2>
+      <form onSubmit={handleSubmit} className="form">
         <input
           className="input"
           type="text"
@@ -35,10 +35,17 @@ function Transfer() {
           value={amount}
           onChange={(e) => setAmount(e.target.value)}
         />
-        <button className="button" type="submit">Transfer</button>
+        <button className="button" type="submit" disabled={!account}>
+          Transfer
+        </button>
       </form>
+
       {status && <div className="message">{status}</div>}
-      {!account && <p style={{ color: 'var(--color-muted)' }}>Connect your wallet first.</p>}
+      {!account && (
+        <p style={{ color: "var(--color-muted)" }}>
+          Connect your wallet first.
+        </p>
+      )}
     </div>
   );
 }
